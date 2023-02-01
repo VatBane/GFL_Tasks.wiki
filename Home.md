@@ -38,12 +38,11 @@
 > Note: при пуше ветки лучше сразу указывать явно Что и Куда
 
 ## Пример работы с репозиторием
-``
-git pull
-git checkout -b feature
-git add .
-git commit -m "Commit msg"
-git push origin feature
-git checkout develop
-git branch -D feature
-``
+* git pull
+* git checkout -b feature
+* git add .
+* git commit -m "Commit msg"
+* git push origin feature
+* git checkout develop
+* git branch -D feature
+
