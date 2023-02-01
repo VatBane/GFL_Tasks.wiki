@@ -1,20 +1,20 @@
-Git useful commands
-Работа с ветками
-git branch - Посмотреть локальные ветки
-git branch -a - Посмотреть все ветки (локальные, ремоут, хэши)
-git branch BranchName - Создать ветку с названием BranchName
-git branch -d BranchName - Удалить ветку с названием BranchName
-git branch -D BranchName - Удалить ветку с названием BranchName. Флаг -D не запрашивает подтверждения
-git checkout BranchName - Переключиться на ветку с названием BranchName
-git checkout -b BranchName - Создать ветку с названием BranchName и сразу на неё переключиться
-Note: git checkout -b можно использовать как переименование ветки, но не забудьте удалить прошлую ветку.
+# Git useful commands
+## Работа с ветками
+* git branch - Посмотреть локальные ветки
+* git branch -a - Посмотреть все ветки (локальные, ремоут, хэши)
+* git branch BranchName - Создать ветку с названием BranchName
+* git branch -d BranchName - Удалить ветку с названием BranchName
+* git branch -D BranchName - Удалить ветку с названием BranchName. Флаг -D не запрашивает подтверждения
+* git checkout BranchName - Переключиться на ветку с названием BranchName
+* git checkout -b BranchName - Создать ветку с названием BranchName и сразу на неё переключиться
+``Note: git checkout -b можно использовать как переименование ветки, но не забудьте удалить прошлую ветку.
 
-Трекинг файлов
+## Трекинг файлов
 git add . - Добавить в трекинг ВСЕ файлы
 git add someFile - Добавить в трекинг только someFile
 Note: коммитить можно только файлы добавленные в трекинг
 
-Работа с коммитами
+## Работа с коммитами
 git commit - Создать коммит сообщение. В этом случае открывается файлик в котором вы записываете какое-либо сообщение о проделанной работе
 git commit -m "some commit msg" - Создать коммит сообщение. Флаг -m позволяет сразу записать сообщение, не открывая файл коммита
 git reset HEAD~ - Удалить последний коммит. Не удаляет изменения в файлах
